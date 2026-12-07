@@ -1,5 +1,7 @@
 # Zero and Random Device Driver
 
+Development guidance: [AGENTS.md](AGENTS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md).
+
 A Windows kernel driver providing zero-filled and random byte streams through two character devices. The implementation is in [zero.cpp](zero.cpp); the current source version is **1.1.0.4**, last updated in September 2021.
 
 | Win32 device path | Native device | Read behavior |
